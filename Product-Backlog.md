@@ -11,10 +11,10 @@ Index | User Stories | Story Point | Risk Level | Released for half-way checkpoi
 **US 01.07.01** | see what habits I need to do today. | 5 | Medium | True
 **US 01.08.01** | see a list of all my habits. | 1 | Low | True
 **US 01.09.01** | for each habit on the list, a visual indicator to show how closely I am following its plan over time. | 5 | High | True
-**US 02.01.01** | denote a habit event when I have done a habit as planned. | 2 | Low |
-**US 02.02.01** | a habit event to have an optional comment of up to 20 characters. | 1 | Low |
+**US 02.01.01** | denote a habit event when I have done a habit as planned. | 2 | Low | True
+**US 02.02.01** | a habit event to have an optional comment of up to 20 characters. | 1 | Low | True
 **US 02.03.01** | a habit event to have an optional photograph to record what happened. | 5 | Medium |
-**US 02.04.01** | view a given habit event and all its available details. | 2 | Low |
+**US 02.04.01** | view a given habit event and all its available details. | 2 | Low | True
 **US 02.05.01** | edit the details of a habit event of mine. | 3 | Medium |
 **US 02.06.01** | delete a habit event of mine. | 2 | Medium |
 **US 03.01.01** | be uniquely identifiable in the system. | 8 | High | True
