@@ -19,7 +19,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 ## Project Part 2 -- Preparation
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/StoryBoard)
-3. [Object-Oriented Analysis](https://github.com/CMPUT301F21T42/HabTrack/wiki/Object-Oriented-Analysis)
+3. [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F21T42/HabTrack/wiki/Object-Oriented-Analysis)
 
 ## Project Part 3 -- Half-Way Checkpoint
 
