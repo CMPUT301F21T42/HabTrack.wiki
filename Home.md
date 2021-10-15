@@ -4,4 +4,7 @@ Welcome to the HabTrack wiki!
 [Members](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/team.txt)
 
 ## Project Part 2 -- Preparation
-* [Storyboard](https://github.com/CMPUT301F21T42/HabTrack/wiki/StoryBoard)
+1. Product Backlog
+2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/StoryBoard)
+3. Object-Oriented Analysis
+
