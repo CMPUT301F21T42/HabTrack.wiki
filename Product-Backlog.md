@@ -1,3 +1,5 @@
+[Outstanding Issues](https://github.com/CMPUT301F21T42/HabTrack/issues)
+
 Index | User Stories | Story Point | Risk Level | Released for half-way checkpoint
 ----- | ------------ | ----------- | ---------- | --------------------------------
 **US 01.01.01** | add a habit, giving it a brief title, reason, and date to start. | 2 | Medium | True
