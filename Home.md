@@ -20,3 +20,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/StoryBoard)
 3. [Object-Oriented Analysis](https://github.com/CMPUT301F21T42/HabTrack/wiki/Object-Oriented-Analysis)
+
+## Project Part 3 -- Half-Way Checkpoint
+
+## Project Part 4 -- Final CheckpointAssignment
