@@ -6,14 +6,35 @@
 ## Habit
 ![Habit](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Habit.JPG)
 
-![FriendRequest](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/FriendRequest.jpg)
-![DrawerFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/DrawerFragment.jpg)
+## Add/View/Edit/Delete Habit
 ![EditFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/EditFragment.JPG)
+
+## Event
 ![Event](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Event.jpg)
+
+## Create/View/Edit/Delete Event
 ![EventFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/EventFragment.jpg)
-![Follower](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Follower.jpg)
+
+## Friends
 ![Friends](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Friends.jpg)
 
+## Drawer Fragment
+![DrawerFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/DrawerFragment.jpg)
 
-![MapActivity](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/MapActivity.JPG)
+## Profile
 ![UserProfile](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/UserProfile.jpg)
+
+## Followers
+![Follower](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Follower.jpg)
+
+## Friend Request
+![FriendRequest](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/FriendRequest.jpg)
+
+
+
+
+
+
+## Map
+![MapActivity](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/MapActivity.JPG)
+
