@@ -1,0 +1,1 @@
+"Document your initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators."
