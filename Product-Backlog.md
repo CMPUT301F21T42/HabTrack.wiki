@@ -1,4 +1,4 @@
-Stories to be released for the half-way checkpoint:
+##Stories to be released for the half-way checkpoint:
 
 ### Habits
 **US 01.01.01**: add a habit, giving it a brief title, reason, and date to start.
