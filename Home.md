@@ -14,6 +14,14 @@ Wendy Zhang | qianyu1 | Wendy404
 TA: [Jill Zheng](jzzheng@ualberta.ca)
 
 ## Sprint Meetings
+* [October 21st, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/October-21st,-2021)
+* October 28th, 2021
+* November 4th, 2021
+== Half-way Checkpoint ==
+* November 11th, 2021
+* November 18th, 2021
+* November 25th, 2021
+== Final Checkpoint ==
 
 ## Project Part 1
 * [Team](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/team.txt)
@@ -25,4 +33,4 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 
 ## Project Part 3 -- Half-Way Checkpoint
 
-## Project Part 4 -- Final CheckpointAssignment
+## Project Part 4 -- Final Checkpoint
