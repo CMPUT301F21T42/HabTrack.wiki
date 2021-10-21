@@ -13,6 +13,8 @@ Wendy Zhang | qianyu1 | Wendy404
 
 TA: [Jill Zheng](jzzheng@ualberta.ca)
 
+## Sprint Meetings
+
 ## Project Part 1
 * [Team](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/team.txt)
 
