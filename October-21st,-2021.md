@@ -1,26 +1,40 @@
 ## Scrum Role Assignment
-* Scrum Master: 
+* Scrum Master: Wendy
   * Enforce Scrum practice
-* Product Owner: 
+* Product Owner: Jenish
   * Keep the backlog
 
 ## User Stories Assignment
-Pair programming?
+Pair programming
 
-**Raunak** - US
+### Raunak, Wendy - Habit
+* US 01.01.01 - 2 s.p.
+* US 01.02.01 - 2 s.p.
+* US 01.03.01 - 2 s.p.
+* US 01.04.01 - 3 s.p.
+* US 01.05.01 - 2 s.p.
+* US 01.06.01 - 1 s.p.
+* US 01.07.01 - 5 s.p.
+* US 01.08.01 - 1 s.p.
 
-**Revanth** - US
+### Revanth, Jasmine - Habit Event
+* US 02.01.01 - 2 s.p.
+* US 02.02.01 - 1 s.p.
+* US 02.04.01 - 2 s.p.
+* US 02.05.01 - 3 s.p.
+* US 02.06.01 - 2 s.p.
 
-**Mattheas** - US
+### Mattheas, Jenish - User Profile
+* US 03.01.01 - 8 s.p.
 
-**Jenish** - US
+#### Assigned story points = 34 / Outstanding story points = 64
 
-**Jasmine** - US
-
-**Wendy** - US
-
-Outstanding story points = 64
-
-Expected velocity = at least 16
+## Minutes
+* Follow [code conventions](https://eclass.srv.ualberta.ca/pluginfile.php/7560710/mod_page/content/6/JavadocF.pdf)
+* Log daily "stand-up" on [Google Drive](https://docs.google.com/spreadsheets/d/1WGRLDTlTaj17PfsZYrildo2TD13In3fybAqNab5HWt8/edit#gid=0)
+* Feedback from Jill:
+  * Required: more regular tool use (every member needs to contribute to the git repo)
 
 ## Questions/Clarifications
+* Use "Authentication" in firestore for user profile
+* Need followup: should habit events be deleted when the associated habit is deleted?
