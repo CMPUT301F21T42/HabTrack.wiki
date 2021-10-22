@@ -32,6 +32,7 @@ Pair programming
 ## Minutes
 * Follow [code conventions](https://eclass.srv.ualberta.ca/pluginfile.php/7560710/mod_page/content/6/JavadocF.pdf)
 * Log daily "stand-up" on [Google Drive](https://docs.google.com/spreadsheets/d/1WGRLDTlTaj17PfsZYrildo2TD13In3fybAqNab5HWt8/edit#gid=0)
+* Use WhatsApp in addition to Slack to facilitate communication
 * Feedback from Jill:
   * Required: more regular tool use (every member needs to contribute to the git repo)
 
