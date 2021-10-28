@@ -1,1 +1,70 @@
-Go over the updated/new requirements
+## Updated/new requirements
+* Update the backlog
+* Re-evaluate story points
+
+### Habit
+* **US 01.01.01** [updated]
+As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private.
+* **US 01.05.01** [updated]
+As a doer, I want to delete a habit of mine, and any corresponding habit events.
+* **US 01.08.02** [new]
+As a doer, I want to manually reorder habits on my list of habits.
+
+### Habit Events
+* **US 02.03.02** [new]
+As a doer, I want the photograph for a habit event to be taken with the camera within the app.
+
+### Habit Following and Sharing
+* **US 05.01.01** [updated]
+As a doer, I want to ask another doer to follow all their public habits.
+* **US 05.02.01** [updated]
+As a doer, I want to grant or deny another doer permission to follow all my public habits.
+* **US 05.03.01** [updated]
+As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
+
+### Geolocation and Maps
+* **US 06.01.01** [updated]
+As a doer, I want a habit event to have an optional location to record where it happened.
+* **US 06.01.02** [new]
+As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
+
+#### Total story points after re-evaluation = 
+
+### Story points completed
+* US 01.02.01 - 2 s.p.
+* US 01.06.01 - 1 s.p.
+* US 03.01.01 - 8 s.p.
+
+#### velocity = 
+
+## This week's plan
+* UML class diagram
+* Edit ui mockups and storyboard to reflect changes
+
+### Raunak, Wendy - Habit
+* US 01.01.01 - 2 s.p. - add privacy attribute
+* US 01.03.01 - 2 s.p. - finish up ui testing
+* US 01.04.01 - 3 s.p. - finish up ui testing
+* US 01.05.01 - 2 s.p. - link with habit event
+* US 01.07.01 - 5 s.p. - finish up ui testing
+* US 01.08.01 - 1 s.p. - finish up ui testing
+* US 01.08.02 -
+
+### Revanth, Jasmine - Habit Event
+* US 02.01.01 - 2 s.p.
+* US 02.02.01 - 1 s.p.
+* US 02.04.01 - 2 s.p.
+* US 02.05.01 - 3 s.p.
+* US 02.06.01 - 2 s.p.
+
+#### Assigned story points = 34 / Outstanding story points = 64
+
+## Minutes
+* Log daily "stand-up" on GitHub discussions
+* Feedback from Jill:
+  * Consider using individual branches for every member instead of for each part of the project
+
+## Questions/Clarifications
+* Do we need to make a video for the prototype demo?
+* Is it ok to use realtime database instead of firestore database?
+* Where to store habit events? As children of the user, or children of a habit?
