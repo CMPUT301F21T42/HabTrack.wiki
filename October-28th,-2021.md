@@ -65,7 +65,7 @@ As a doer, I want the location for a habit event to be specified using a map wit
   * Consider using individual branches for every member instead of for each part of the project
 
 ## Questions/Clarifications
-* Javadoc issue
+* Javadoc issues: what format? errors when generating?
 * Do we need to make a video for the prototype demo?
 * Is it ok to use realtime database instead of firestore database?
 * Where to store habit events? As children of the user, or children of a habit?
