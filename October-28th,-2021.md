@@ -8,7 +8,7 @@ As a doer, I want to add a habit, giving it a brief title, reason, date to start
 * **US 01.05.01** [updated]
 As a doer, I want to delete a habit of mine, and any corresponding habit events.
 * **US 01.08.02** [new]
-As a doer, I want to manually reorder habits on my list of habits.
+As a doer, I want to manually reorder habits on my list of habits. - 3 s.p. low
 
 ### Habit Events
 * **US 02.03.02** [new]
@@ -26,7 +26,7 @@ As a doer, I want to view the public habits and visual indicators of the other d
 * **US 06.01.01** [updated]
 As a doer, I want a habit event to have an optional location to record where it happened.
 * **US 06.01.02** [new]
-As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
+As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location. - 5 s.p. medium
 
 #### Total story points after re-evaluation = 
 
@@ -74,5 +74,4 @@ As a doer, I want the location for a habit event to be specified using a map wit
 * Database for testing: does not need to be a new database.
 
 
-* Find id for bottom navigation
 * Redirect to user profile activity
