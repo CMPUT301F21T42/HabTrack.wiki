@@ -73,4 +73,6 @@ As a doer, I want the location for a habit event to be specified using a map wit
 * Unique identifier for user: email alone is fine.
 * Database for testing: does not need to be a new database.
 
+
 * Find id for bottom navigation
+* Redirect to user profile activity
