@@ -63,9 +63,12 @@ As a doer, I want the location for a habit event to be specified using a map wit
 * Log daily "stand-up" on GitHub discussions
 * Feedback from Jill:
   * Consider using individual branches for every member instead of for each part of the project
+  * Part 2 feedbacks through email by weekend.
 
 ## Questions/Clarifications
 * Javadoc issues: what format? errors when generating?
-* Do we need to make a video for the prototype demo?
-* Is it ok to use realtime database instead of firestore database?
-* Where to store habit events? As children of the user, or children of a habit?
+* Do we need to make a video for the prototype demo? Video not needed.
+* Is it ok to use realtime database instead of firestore database? Have to use **Firestore database**.
+* Where to store habit events? As children of the user, or children of a habit? For the group.
+* Unique identifier for user: email alone is fine.
+* Database for testing: does not need to be a new database.
