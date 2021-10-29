@@ -63,7 +63,7 @@ As a doer, I want the location for a habit event to be specified using a map wit
 * Log daily "stand-up" on GitHub discussions
 * Feedback from Jill:
   * Consider using individual branches for every member instead of for each part of the project
-  * Part 2 feedbacks through email by weekend.
+  * Part 2 feedbacks through email by the weekend.
 
 ## Questions/Clarifications
 * Javadoc issues: what format? errors when generating?
