@@ -60,18 +60,16 @@ As a doer, I want the location for a habit event to be specified using a map wit
 #### Assigned story points = 34 / Outstanding story points = 64
 
 ## Minutes
-* Log daily "stand-up" on GitHub discussions
+* Log daily "stand-up" on [GitHub Discussions](https://github.com/CMPUT301F21T42/HabTrack/discussions)
 * Feedback from Jill:
   * Consider using individual branches for every member instead of for each part of the project
-  * Part 2 feedbacks through email by the weekend.
+    * What we decided to do: create a sub-branch whenever we need to make changes, and delete after merging
+  * Part 2 feedbacks through email by the weekend
 
 ## Questions/Clarifications
-* Javadoc issues: what format? errors when generating?
-* Do we need to make a video for the prototype demo? Video not needed.
-* Is it ok to use realtime database instead of firestore database? Have to use **Firestore database**.
+* Javadoc issues: what format? errors when generating? Raunak is going to ask Ken for it.
+* Do we need to make a video for the prototype demo? Not needed.
+* Is it ok to use Realtime database instead of Firestore database? Have to use **Firestore database**.
 * Where to store habit events? As children of the user, or children of a habit? Children of habit.
 * Unique identifier for user: email alone is fine.
-* Database for testing: does not need to be a new database.
-
-
-* Redirect to user profile activity
+* Database for testing: does not need to be a separate database.
