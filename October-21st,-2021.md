@@ -27,7 +27,7 @@ Pair programming
 ### Mattheas, Jenish - User Profile
 * US 03.01.01 - 8 s.p.
 
-#### Assigned story points = 34 / Outstanding story points = 64
+#### Assigned story points = 36 / Outstanding story points = 64
 
 ## Minutes
 * Follow [code conventions](https://eclass.srv.ualberta.ca/pluginfile.php/7560710/mod_page/content/6/JavadocF.pdf)
