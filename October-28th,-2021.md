@@ -43,7 +43,6 @@ As a doer, I want the location for a habit event to be specified using a map wit
 * Edit ui mockups and storyboard to reflect changes
 
 ### Raunak, Wendy - Habit
- - 2 s.p. - add privacy attribute - make the startDate uneditable after it is set
 * US 01.03.01 - 2 s.p. - finish up ui testing
 * US 01.04.01 - 3 s.p. - finish up ui testing
 * US 01.05.01 - 2 s.p. - link with habit event
