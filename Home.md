@@ -16,7 +16,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 ## Sprint Meetings
 * [October 21st, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/October-21st,-2021)
 * [October 28th, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/October-28th,-2021)
-* November 4th, 2021
+* [November 4th, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/November-4th,-2021)
 == Half-way Checkpoint ==
 * November 11th, 2021
 * November 18th, 2021
