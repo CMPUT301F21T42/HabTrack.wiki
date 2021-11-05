@@ -30,11 +30,5 @@
 ## Friend Request
 ![FriendRequest](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/FriendRequest.jpg)
 
-
-
-
-
-
 ## Map
 ![MapActivity](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/MapActivity.JPG)
-
