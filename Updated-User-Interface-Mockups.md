@@ -7,7 +7,7 @@
 ![Habit](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Habit.JPG)
 
 ## **[UPDATED]** Add/View/Edit/Delete Habit
-![EditFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/EditFragment_Part3.JPG)
+![EditFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/EditFragment_Part3.png)
 
 ## Event
 ![Event](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Event.jpg)
@@ -22,7 +22,7 @@
 ![DrawerFragment](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/DrawerFragment.jpg)
 
 ## **[UPDATED]** Profile
-![UserProfile](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/UserProfile_Part3.jpg)
+![UserProfile](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/UserProfile_Part3.png)
 
 ## Followers
 ![Follower](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/Follower.jpg)
