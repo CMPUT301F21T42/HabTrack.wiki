@@ -1,5 +1,7 @@
 "Diagram the layout of your main user interface and major dialogs, with comments describing the important elements."
 
+Feedbacks were addressed in [Add/View/Edit/Delete Habit](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-User-Interface-Mockups#updated-addvieweditdelete-habit) and [Profile](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-User-Interface-Mockups#updated-profile).
+
 ## Login and Signup
 ![LoginSignup](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/LoginSignup.jpg)
 
