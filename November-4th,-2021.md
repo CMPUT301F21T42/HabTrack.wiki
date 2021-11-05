@@ -42,5 +42,5 @@
 
 ## Questions/Clarifications
 * Javadoc issues: remains unresolved.
-* Need to use GitHub Actions?
+* Need to use GitHub Actions? That would be great.
 * Need to update only storyboard or mockup as well?
