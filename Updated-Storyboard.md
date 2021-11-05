@@ -1,1 +1,5 @@
-https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/UserProfile_Part3.png
+"Diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered."
+
+Created using figma.
+
+![UI mockup](https://github.com/CMPUT301F21T42/HabTrack/blob/main/doc/StoryBoard_Part3.png)
