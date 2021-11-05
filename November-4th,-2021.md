@@ -1,7 +1,7 @@
 ## Review the [rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560300/mod_resource/content/5/project-part-3-rubric.pdf)
 * Addressing feedbacks:
   * [x] UI
-  * [x] OO Analysis
+  * [x] OO Analysis (CRC cards)
 * Code
   * [x] 1/2 requirements
   * [x] Connectivity to server
