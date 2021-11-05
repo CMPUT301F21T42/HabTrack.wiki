@@ -37,10 +37,7 @@
 #### velocity = 26
 #### Outstanding story points = 77 - 13 - 26 = 38
 
-## Minutes
-* Feedback from Jill:
-
 ## Questions/Clarifications
 * Javadoc issues: remains unresolved.
 * Need to use GitHub Actions? That would be great.
-* Need to update only storyboard or mockup as well?
+* Need to update only storyboard or mockup as well? Both.
