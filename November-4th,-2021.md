@@ -6,19 +6,19 @@
   * [x] 1/2 requirements
   * [x] Connectivity to server
   * [x] Follows conventions
-* [ ] Documentation
+* [x] Documentation
 * Test Cases
   * [x] Unit tests
   * [x] Intent tests
 * OO Design
-  * [ ] UML
-  * [ ] Entity | Control | Boundary objects
-  * [ ] Labels and comments
-* [ ] Product Backlog
-* [ ] User Interface Mockups and Storyboard
-* [ ] Sprint Planning and Reviews
+  * [x] UML
+  * [x] Entity | Control | Boundary objects
+  * [x] Labels and comments
+* [x] Product Backlog
+* [x] User Interface Mockups and Storyboard
+* [x] Sprint Planning and Reviews
 * [ ] Demo
-* [ ] GitHub usage
+* [x] GitHub usage
 * Relative Quality
 
 ### Story points completed
