@@ -33,6 +33,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 3. [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-2-Object-Oriented-Analysis)
 
 ## Project Part 3 -- Half-Way Checkpoint
+[Work Split](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-3-Work-Split)
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
 2. **Updated** [User Interface Mockups](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-User-Interface-Mockups#updated-addvieweditdelete-habit) and [Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-Storyboard)
 3. Object-Oriented Analysis: [UML class diagram](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-3-Object-Oriented-Analysis) and **Updated** [CRC cards](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-CRC-Cards)
