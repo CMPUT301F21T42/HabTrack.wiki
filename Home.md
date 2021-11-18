@@ -39,3 +39,4 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 3. Object-Oriented Analysis: [UML class diagram](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-3-Object-Oriented-Analysis) and **Updated** [CRC cards](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-CRC-Cards)
 
 ## Project Part 4 -- Final Checkpoint
+[Work Split](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-4-Work-Split)
