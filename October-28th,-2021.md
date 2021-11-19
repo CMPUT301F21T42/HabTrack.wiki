@@ -1,3 +1,5 @@
+## Attendance: full attendance
+
 ## Updated/new requirements
 * Update the backlog
 * Re-evaluate story points
