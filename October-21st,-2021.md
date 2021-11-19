@@ -1,3 +1,5 @@
+## Attendance: full attendance
+
 ## Scrum Role Assignment
 * Scrum Master: Wendy
   * Enforce Scrum practice
