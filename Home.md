@@ -31,6 +31,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
 2. [User Interface Mockups](https://github.com/CMPUT301F21T42/HabTrack/wiki/User-Interface-Mockups) and [Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/StoryBoard)
 3. [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-2-Object-Oriented-Analysis)
+
 [Rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560298/mod_resource/content/3/project-part-2-rubric.pdf)
 
 ## Project Part 3 -- Half-Way Checkpoint
@@ -38,6 +39,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
 2. **Updated** [User Interface Mockups](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-User-Interface-Mockups#updated-addvieweditdelete-habit) and [Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-Storyboard)
 3. Object-Oriented Analysis: [UML class diagram](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-3-Object-Oriented-Analysis) and **Updated** [CRC cards](https://github.com/CMPUT301F21T42/HabTrack/wiki/Updated-CRC-Cards)
+
 [Rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560300/mod_resource/content/5/project-part-3-rubric.pdf)
 
 ## Project Part 4 -- Final Checkpoint
