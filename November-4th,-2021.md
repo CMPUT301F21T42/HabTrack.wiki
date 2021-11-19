@@ -1,3 +1,5 @@
+## Attendance: full attendance
+
 ## Review the [rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560300/mod_resource/content/5/project-part-3-rubric.pdf)
 * Addressing feedbacks:
   * [x] UI
