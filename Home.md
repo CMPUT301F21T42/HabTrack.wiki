@@ -19,7 +19,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 * [November 4th, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/November-4th,-2021)
 == Half-way Checkpoint ==
 * [November 11th, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/November-11th,-2021)
-* November 18th, 2021
+* [November 18th, 2021](https://github.com/CMPUT301F21T42/HabTrack/wiki/November-18th,-2021)
 * November 25th, 2021
 == Final Checkpoint ==
 
