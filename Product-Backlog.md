@@ -1,3 +1,4 @@
+* [Backlog Guide](https://github.com/CMPUT301F21T42/HabTrack/issues)
 * [Github Outstanding Isssues](https://github.com/CMPUT301F21T42/HabTrack/projects/1)
 
 Index | User Stories | Story Point | Risk Level | Released for half-way checkpoint | Member assigned | Completeness |
