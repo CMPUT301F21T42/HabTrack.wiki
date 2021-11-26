@@ -34,5 +34,5 @@
 * Group codes based on User Stories' categories?
 
 ## Questions/Clarifications
-* How to cite reused code
-* Demo: How to connect two devices to show the "habit following and sharing" user stories
+* How to cite reused code: URL, author, date accessed.
+* Demo: How to connect two devices to show the "habit following and sharing" user stories.
