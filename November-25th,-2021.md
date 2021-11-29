@@ -3,10 +3,10 @@
 ## Review the [rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560302/mod_resource/content/3/project-part-4-rubric.pdf)
 * Addressing feedbacks:
   * [ ] Code Documentation: add java doc for MainActivity and UserLoginStatusActivity
-  * [ ] Update all UI/Storyboard based on actual implementations
+  * [x] Update all UI/Storyboard based on actual implementations
   * [x] Change UI: color schemes
   * [x] GitHub Actions for continuous integration
-* [ ] Code
+* [x] Code
 * [x] Documentation
 * Test Cases
   * [ ] Unit tests
@@ -16,7 +16,7 @@
   * [ ] Entity | Control | Boundary objects
   * [ ] Labels and comments
 * [x] Product Backlog
-* [ ] User Interface Mockups and Storyboard
+* [x] User Interface Mockups and Storyboard
 * [ ] Sprint Planning and Reviews
 * [ ] Demo
 * [x] GitHub usage
