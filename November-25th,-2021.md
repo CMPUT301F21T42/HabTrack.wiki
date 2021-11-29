@@ -4,7 +4,7 @@
 * Addressing feedbacks:
   * [ ] Code Documentation: add java doc for MainActivity and UserLoginStatusActivity
   * [ ] Update all UI/Storyboard based on actual implementations
-  * [ ] Change UI: color schemes
+  * [x] Change UI: color schemes
   * [x] GitHub Actions for continuous integration
 * [ ] Code
 * [x] Documentation
@@ -22,12 +22,7 @@
 * [x] GitHub usage
 * Relative Quality
 
-### Story points completed
-* US 01.09.01 - 5 s.p.
-* US 06.01.01 - 3 s.p.
-* US 06.01.02 - 5 s.p.
-
-#### velocity = 
+### Story points completed: ALL
 
 ## Minutes
 * Delete ViewModels since we are not using them
