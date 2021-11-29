@@ -45,7 +45,7 @@ TA: [Jill Zheng](jzzheng@ualberta.ca)
 ## Project Part 4 -- Final Checkpoint
 [Work Split](https://github.com/CMPUT301F21T42/HabTrack/wiki/Project-Part-4-Work-Split)
 1. [Product Backlog](https://github.com/CMPUT301F21T42/HabTrack/wiki/Product-Backlog)
-2. **Updated** User Interface Mockups and Storyboard Sequences
+2. **Updated** User Interface Mockups and [Storyboard Sequences](https://github.com/CMPUT301F21T42/HabTrack/wiki/Final-Storyboard)
 3. Object-Oriented Analysis: UML class diagram
 
 [Rubric](https://eclass.srv.ualberta.ca/pluginfile.php/7560302/mod_resource/content/3/project-part-4-rubric.pdf)
